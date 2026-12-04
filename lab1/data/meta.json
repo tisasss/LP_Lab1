@@ -1,0 +1,17 @@
+{
+  "variant": 6,
+  "group": 507,
+  "N": 27,
+  "Q": 0,
+  "Y": 26,
+  "seed": 10027,
+  "horizon_h": 24,
+  "n_stations": 5,
+  "description": "План выработки электроэнергии станциями: минимум затрат, 5 станций, 24 ч",
+  "units": {
+    "Pmin,Pmax,ramp,demand_mw": "МВт",
+    "cost": "₽/МВт·ч",
+    "objective": "₽ за сутки",
+    "shadow_price_balance": "₽/МВт·ч"
+  }
+}

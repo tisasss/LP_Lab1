@@ -1,0 +1,11 @@
+=== Сценарий: base ===
+status = 0 (Optimization terminated successfully. (HiGHS Status 7: Optimal))
+#var=120, #eq=24, #ineq=230
+obj(solver) = 28107440.00 ₽
+verify_ok   = True, obj(NumPy) = 28107440.00 ₽
+[bounds]  Pmin нарушено на 0.000e+00 МВт;  Pmax нарушено на 0.000e+00 МВт
+[balance] max |Σ_i p_it − D_t| = 0.000e+00 МВт
+[ramp ↑]  max превышение 0.000e+00 МВт
+[ramp ↓]  max превышение 0.000e+00 МВт
+[obj]     NumPy = 28107440.00 ₽ | solver = 28107440.00 ₽ | |Δ| = 0.000e+00 ₽
+[result]  ДОПУСТИМО
